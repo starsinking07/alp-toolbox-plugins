@@ -1,0 +1,43 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "miku-01",
+  "name": "Hatsune Miku / Digital Stage",
+  "version": "1.3.12",
+  "base": "light",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "初音未来数字舞台主题：苍绿半透明界面、柔和人物壁纸幕布、Q 版 Miku 立绘与音符星芒点缀。",
+  "palette": {
+    "bg": "#eaf7f6",
+    "fg": "#263438",
+    "card": "#f7fdfd",
+    "muted": "#dff1f0",
+    "muted_fg": "#5b6e71",
+    "border": "#8fc9c6",
+    "input": "#85bfbc",
+    "primary": "#279f98",
+    "primary_fg": "#f8ffff",
+    "sidebar": "#f3fbfb",
+    "sidebar_border": "#8fc9c6",
+    "tile": "#e6f6f5"
+  },
+  "chart": {
+    "cpu": "#279f98",
+    "gpu": "#db5f91",
+    "fan": "#397db6",
+    "grid": "#c6e8e6",
+    "tick": "#5b6e71"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 84,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

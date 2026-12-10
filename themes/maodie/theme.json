@@ -1,0 +1,43 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "maodie",
+  "name": "耄耋",
+  "version": "1.2.0",
+  "base": "light",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "奶油棕色耄耋主题，使用透明猫图、低对比猫爪抓痕元素与「哈基米史上最高的山」侧栏题字。",
+  "palette": {
+    "bg": "#fbf1e2",
+    "fg": "#3a271f",
+    "card": "#fffaf1",
+    "muted": "#f2e4d2",
+    "muted_fg": "#745f4d",
+    "border": "#d4b18a",
+    "input": "#cfaa82",
+    "primary": "#a66f3d",
+    "primary_fg": "#ffffff",
+    "sidebar": "#fffaf1",
+    "sidebar_border": "#d4b18a",
+    "tile": "#f7ebd9"
+  },
+  "chart": {
+    "cpu": "#a66f3d",
+    "gpu": "#c77579",
+    "fan": "#6f9faa",
+    "grid": "#e5ceb2",
+    "tick": "#6d5746"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 92,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

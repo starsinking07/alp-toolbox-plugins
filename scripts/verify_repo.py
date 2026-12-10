@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import zipfile
 from urllib.error import URLError
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import Request, urlopen
@@ -186,7 +187,45 @@ def _check_catalog_and_plugins() -> tuple[dict, dict[str, Path]]:
         raise ValueError(f'catalog.json: entries without extension manifests {sorted(by_id.keys() - seen_ids)}')
     tmpl = json.loads((REPO_ROOT / 'templates' / 'extension-template' / 'plugin.json').read_text(encoding='utf-8'))
     _validate_manifest(tmpl, plugin_schema, label='templates/extension-template/plugin.json')
-    print(f'[PASS] Schemas, catalog and {len(plugin_manifests)} official extension installer(s)')
+
+    theme_count = 0
+    themes = catalog.get('themes', [])
+    if themes:
+        theme_schema = json.loads((REPO_ROOT / 'schemas' / 'theme.schema.json').read_text(encoding='utf-8'))
+        seen_themes = set()
+        for idx, entry in enumerate(themes):
+            _validate_manifest(entry, theme_schema, label=f'catalog.json.themes[{idx}]')
+            tid = entry['id']
+            if tid in seen_themes:
+                raise ValueError(f'catalog.json.themes: duplicate theme ID {tid}')
+            seen_themes.add(tid)
+            zip_name = f'{tid}-v{entry["version"]}.zip'
+            theme_dir = REPO_ROOT / 'themes' / tid
+            dist_dir = theme_dir / 'dist'
+            archive = dist_dir / zip_name
+            if not archive.is_file():
+                raise ValueError(f'theme {tid}: missing archive {archive.relative_to(REPO_ROOT)}')
+            raw = archive.read_bytes()
+            sha = hashlib.sha256(raw).hexdigest()
+            if sha != entry['sha256']:
+                raise ValueError(f'theme {tid}: SHA-256 mismatch ({sha} != {entry["sha256"]})')
+            if len(raw) != entry['size']:
+                raise ValueError(f'theme {tid}: size mismatch ({len(raw)} != {entry["size"]})')
+            sums = (dist_dir / 'SHA256SUMS.txt').read_text(encoding='utf-8').splitlines()
+            expected_line = f'{sha}  {zip_name}'
+            if expected_line not in sums:
+                raise ValueError(f'theme {tid}: SHA256SUMS.txt missing {expected_line!r}')
+            local_mf = json.loads((theme_dir / 'theme.json').read_text(encoding='utf-8'))
+            with zipfile.ZipFile(archive, 'r') as zf:
+                zip_mf = json.loads(zf.read(f'{tid}/theme.json').decode('utf-8'))
+            if local_mf != zip_mf:
+                raise ValueError(f'theme {tid}: theme.json differs from zip archive manifest')
+            for field in ('id', 'name', 'version', 'base', 'card_style', 'author'):
+                if zip_mf.get(field) != entry.get(field):
+                    raise ValueError(f'theme {tid}: catalog.{field} differs from theme.json')
+            downloads[entry['downloadUrl']] = archive
+            theme_count += 1
+    print(f'[PASS] Schemas, catalog, {len(plugin_manifests)} extension(s) and {theme_count} theme pack(s)')
     return catalog, downloads
 
 

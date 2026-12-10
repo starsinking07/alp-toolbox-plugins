@@ -1,0 +1,43 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "doro",
+  "name": "Doro",
+  "version": "1.2.0",
+  "base": "light",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "珍珠象牙白基底、玫瑰粉主色、香槟金与淡薰衣草点缀，含 Doro 透明立绘与侧栏手写徽记。",
+  "palette": {
+    "bg": "#fff8fa",
+    "fg": "#312823",
+    "card": "#fffefd",
+    "muted": "#f7eef2",
+    "muted_fg": "#746a62",
+    "border": "#e3cfd7",
+    "input": "#dccbd3",
+    "primary": "#cc7f9f",
+    "primary_fg": "#ffffff",
+    "sidebar": "#fffefd",
+    "sidebar_border": "#e3cfd7",
+    "tile": "#faf1f5"
+  },
+  "chart": {
+    "cpu": "#cc7f9f",
+    "gpu": "#8476bd",
+    "fan": "#b69a64",
+    "grid": "#efe3e8",
+    "tick": "#746a62"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 92,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

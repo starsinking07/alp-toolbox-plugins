@@ -36,6 +36,12 @@
       "items": {
         "$ref": "./plugin.schema.json"
       }
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "$ref": "./theme.schema.json"
+      }
     }
   }
 }

@@ -1,0 +1,43 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "xiaoba",
+  "name": "小八",
+  "version": "1.2.0",
+  "base": "light",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "蓝白奶油小八主题，柔和天蓝描边、暖奶油柔透卡片与 Chiikawa 透明插画。",
+  "palette": {
+    "bg": "#fff8df",
+    "fg": "#4b302a",
+    "card": "#fffdf3",
+    "muted": "#e5f6fb",
+    "muted_fg": "#6d635c",
+    "border": "#8fc2df",
+    "input": "#9fc9df",
+    "primary": "#73a5c8",
+    "primary_fg": "#ffffff",
+    "sidebar": "#fffdf4",
+    "sidebar_border": "#8fc2df",
+    "tile": "#eef9fc"
+  },
+  "chart": {
+    "cpu": "#73a5c8",
+    "gpu": "#ff96a8",
+    "fan": "#8ccfba",
+    "grid": "#cfeaf1",
+    "tick": "#75544c"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 90,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

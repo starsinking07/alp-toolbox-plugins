@@ -1,0 +1,43 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "shinchan",
+  "name": "蜡笔小新",
+  "version": "1.0.11",
+  "base": "light",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "暖奶油底色配红黄蓝蜡笔配色、原版幕布与蜡笔小新插画、星星气球贴纸装饰。",
+  "palette": {
+    "bg": "#fff0cc",
+    "fg": "#3b2a20",
+    "card": "#fff8e7",
+    "muted": "#ffe6b8",
+    "muted_fg": "#6f5545",
+    "border": "#e9a35f",
+    "input": "#ebb06d",
+    "primary": "#ef4b2a",
+    "primary_fg": "#fffaf0",
+    "sidebar": "#fff6dc",
+    "sidebar_border": "#e7a466",
+    "tile": "#fff2d2"
+  },
+  "chart": {
+    "cpu": "#ef4b2a",
+    "gpu": "#78c5ed",
+    "fan": "#75c276",
+    "grid": "#f2cb9b",
+    "tick": "#6f4330"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 88,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

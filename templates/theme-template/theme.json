@@ -1,0 +1,37 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "my-custom-theme",
+  "name": "我的自定义主题",
+  "version": "1.0.0",
+  "base": "dark",
+  "card_style": "soft",
+  "author": "YourName",
+  "description": "在此填写一句主题风格介绍（明暗基底、主色与视觉亮点）。",
+  "palette": {
+    "bg": "#0b101b",
+    "fg": "#eef4ff",
+    "card": "#131b2b",
+    "muted": "#1a2438",
+    "muted_fg": "#9fb1cc",
+    "border": "#2a3b59",
+    "input": "#314568",
+    "primary": "#38bdf8",
+    "primary_fg": "#07111a",
+    "danger": "#f43f5e",
+    "sidebar": "#0e1524",
+    "sidebar_border": "#24344f",
+    "sidebar_accent": "#18253c",
+    "tile": "#101828",
+    "chip_bg": "#152b3d",
+    "chip_border": "#2c6d91",
+    "hover_line": "#56ccf2",
+    "nav_indicator": "#1b3650"
+  },
+  "chart": {
+    "cpu": "#38bdf8",
+    "gpu": "#a78bfa",
+    "fan": "#34d399",
+    "grid": "#1f2e47",
+    "tick": "#9fb1cc"
+  }
+}

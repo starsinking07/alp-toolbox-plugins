@@ -1,0 +1,49 @@
+{
+  "contract": "alp-theme/v1",
+  "id": "cyberpunk2077",
+  "name": "Cyberpunk 2077",
+  "version": "1.2.1",
+  "base": "dark",
+  "card_style": "soft",
+  "author": "Eureka-o",
+  "description": "暗夜赛博朋克主题：标志性赛博黄、青色 HUD 线条、品红故障点缀，含 Hero 立绘与侧栏竖排标志。",
+  "palette": {
+    "bg": "#05070c",
+    "fg": "#eef8ff",
+    "card": "#0e141d",
+    "muted": "#121a25",
+    "muted_fg": "#9fb2c2",
+    "border": "#1d536b",
+    "input": "#2e4052",
+    "primary": "#e8dd32",
+    "primary_fg": "#05070c",
+    "danger": "#ff3b5c",
+    "sidebar": "#080b11",
+    "sidebar_border": "#1c5772",
+    "sidebar_accent": "#101a25",
+    "tile": "#0b121b",
+    "chip_bg": "#252818",
+    "chip_border": "#8d8e30",
+    "hover_line": "#6e9a62",
+    "nav_indicator": "#2c321b"
+  },
+  "chart": {
+    "cpu": "#e8dd32",
+    "gpu": "#00d7ff",
+    "fan": "#ff2bd6",
+    "grid": "#1b2b39",
+    "tick": "#b8cedd"
+  },
+  "background": {
+    "file": "backdrop.webp",
+    "blur": 0,
+    "opacity": 94,
+    "tint_alpha": 0
+  },
+  "hero": {
+    "file": "hero.webp"
+  },
+  "sidebar_art": {
+    "file": "sidebar.webp"
+  }
+}

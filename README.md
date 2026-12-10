@@ -33,6 +33,16 @@ Alp 工具箱是黑鲨风神 Pro（BRB02）和黑鲨风神（BRB03）的 Windows
 
 PresentMon 读取 Windows ETW 的呈现事件，采帧对游戏进程零注入。采集器随扩展独立安装，工具箱在启用前对照内置 SHA-256 核验官方采集器。
 
+## 官方主题库
+
+收录 6 套 IP 风格主题包（**Cyberpunk 2077 / Doro / 耄耋 / Hatsune Miku / 小八 / 蜡笔小新**），适用于 **Alp 工具箱 `v0.2.3-beta-1209 r4` 及以上版本**，可在「设置 → 主题 → 主题下载」中一键拉取与 SHA-256 校验安装，也可手动导入 `.zip`。[浏览全部 6 套主题与校验清单](themes/README.md)
+
+> **原作者致谢**：上述 6 套主题均借鉴并改编自 **[Eureka-o](https://github.com/Eureka-o)** 维护的开源仓库 **[Eureka-o/FanControl-Plugins](https://github.com/Eureka-o/FanControl-Plugins/tree/main/themes)**，感谢原作者 **Eureka-o** 的创意与开源分享。
+
+## 制作自己的主题（手工 / AI 通用）
+
+仓库内置了完整的 `alp-theme/v1` 主题起步模板、AI 生成提示词与一键校验打包脚本，可直接改色配图，或把提示词发给 AI 快速生成可导入的 `.zip` 主题包。[主题制作模板](templates/theme-template/README.md) · [喂给 AI 的 Prompt](templates/theme-template/AI-PROMPT.md) · [清单示例](templates/theme-template/theme.json)
+
 ## 为 Alp 做一个扩展
 
 从独立安装和卸载开始，接入 Alp 的扩展卡片，再提交清单与校验结果。[开发指南](docs/plugin-dev-guide.md) · [起步模板](templates/extension-template/README.md)
